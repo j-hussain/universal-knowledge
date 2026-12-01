@@ -1,0 +1,32 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.secrets/
+credentials.json
+*.pem
+*.key
+
+# Python and notebook runtimes
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+__marimo__/
+.DS_Store
+
+# Bulky artifacts. Keep small evidence outside these directories.
+/data/
+/models/
+weights/
+checkpoints/
+activation_cache/
+.cache/
+/results/raw/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
